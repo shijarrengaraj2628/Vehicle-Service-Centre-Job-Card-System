@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Service Centre Job Card System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+            <h1>Vehicle Service Centre</h1>
+
+        </div>
+
+        <p>Job Card & Billing Register</p>
+
+    </header>
+
+
+
+    <!-- SEARCH -->
+
+    <section class="top-bar">
+
+        <input type="text"
+            id="search"
+            placeholder="Search Vehicle Number or Customer">
+
+        <select id="statusFilter">
+
+            <option value="All">All Status</option>
+
+            <option value="Pending">Pending</option>
+
+            <option value="In Progress">In Progress</option>
+
+            <option value="Completed">Completed</option>
+
+        </select>
+
+    </section>
+
+
+
+
+    <!-- FORM -->
+
+    <section class="form-container">
+
+        <h2>Add / Update Job Card</h2>
+
+        <form id="jobForm">
+
+            <input
+                type="text"
+                id="jobId"
+                placeholder="Job ID"
+                required>
+
+            <input
+                type="text"
+                id="vehicleNo"
+                placeholder="Vehicle Number"
+                required>
+
+            <input
+                type="text"
+                id="customer"
+                placeholder="Customer Name"
+                required>
+
+            <input
+                type="text"
+                id="work"
+                placeholder="Work Description"
+                required>
+
+            <input
+                type="number"
+                id="parts"
+                placeholder="Parts Cost"
+                required>
+
+            <input
+                type="number"
+                id="labour"
+                placeholder="Labour Cost"
+                required>
+
+            <input
+                type="date"
+                id="dateIn"
+                required>
+
+            <input
+                type="date"
+                id="dateOut"
+                required>
+
+            <select id="status">
+
+                <option>Pending</option>
+
+                <option>In Progress</option>
+
+                <option>Completed</option>
+
+            </select>
+
+            <input
+                type="text"
+                id="total"
+                placeholder="Total Bill"
+                readonly>
+
+            <button type="submit">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Job Card
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+
+
+    <!-- TABLE -->
+
+    <section class="table-container">
+
+        <h2>Job Card Records</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Job ID</th>
+
+                    <th>Vehicle</th>
+
+                    <th>Customer</th>
+
+                    <th>Work</th>
+
+                    <th>Parts</th>
+
+                    <th>Labour</th>
+
+                    <th>Total</th>
+
+                    <th>Date In</th>
+
+                    <th>Date Out</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableBody">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+
+
+    <!-- MESSAGES -->
+
+    <div id="loadingMessage" class="message">
+
+        Loading Records...
+
+    </div>
+
+    <div id="emptyMessage" class="message">
+
+        No Records Found
+
+    </div>
+
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="data/sampleData.js"></script>
+
+    <script src="script.js"></script>
+<footer>
+
+    <div class="footer-content">
+
+        <h3>Vehicle Service Centre Job Card & Billing Register</h3>
+
+        <p>
+            A simple and efficient system for managing vehicle service jobs,
+            billing records, and customer information.
+        </p>
+
+        <hr>
+
+        <p>
+            © 2026 Vehicle Service Centre | Developed by <strong>R. Shija</strong>
+        </p>
+
+        <p>
+            SIH 2026 Internal Practical Assessment
+        </p>
+
+    </div>
+
+</footer>
+</body>
+
+</html>
